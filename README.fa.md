@@ -1,7 +1,14 @@
-<!--
-  Before publishing, replace LOGO_URL, SCREENSHOT_URL and AETHER_URL,
-  exactly as in README.md.
--->
+> [!CAUTION]
+> <div dir="rtl">
+>
+> ## ⚠️ نسخه‌ت قدیمی‌تر از 2.3.0 هست؟ لطفاً آپدیت کن
+>
+> **نسخه‌های 1.0.0 تا 2.2.1 دیگه پشتیبانی نمیشن و از دسترس خارج شدن.** اصلاحات مهم امنیتی و پایداری که توی 2.3.0 هست رو ندارن
+>
+> - **[آخرین نسخه رو دانلود کن](https://github.com/snarefps/NullVPN/releases/latest)** و روی همون قبلی نصبش کن، لازم نیست اول پاکش کنی
+> - فایل‌های قدیمی NullVPN رو از سایت‌ها، کانال‌ها و چت‌های دیگه نصب نکن
+>
+> </div>
 
 <div align="center">
 
@@ -9,8 +16,8 @@
 
 # NullVPN
 
-<p dir="rtl"><b>یک کلاینت Xray رایگان، سریع و ساده برای ویندوز و اندروید و لینوکس و مک و ios.</b><br>
-نه تبلیغ، نه حساب کاربری، نه ردیابی، نه چیزی برای خریدن.</p>
+<p dir="rtl"><b>یه کلاینت Xray رایگان، سریع و ساده برای ویندوز، اندروید، مک، آیفون و لینوکس</b><br>
+نه تبلیغ، نه حساب کاربری، نه ردیابی، نه چیزی برای خریدن</p>
 
 [![Latest release](https://img.shields.io/github/v/release/snarefps/NullVPN?style=for-the-badge&color=4c7dff&label=release)](https://github.com/snarefps/NullVPN/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/snarefps/NullVPN/total?style=for-the-badge&color=2ea043)](https://github.com/snarefps/NullVPN/releases)
@@ -44,6 +51,7 @@
 | **Android 7.0+**<br><sub>اکثر گوشی‌ها · اگر مطمئن نیستید این نسخه را انتخاب کنید</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-android-arm64-v8a.apk"><img src="https://img.shields.io/badge/Download-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-android-arm64-v8a.apk</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | Android<br><sub>گوشی‌های قدیمی ۳۲ بیتی</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-android-armeabi-v7a.apk"><img src="https://img.shields.io/badge/Download-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-android-armeabi-v7a.apk</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | Android<br><sub>شبیه‌سازها و تبلت‌های x86</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-android-x86_64.apk"><img src="https://img.shields.io/badge/Download-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-android-x86_64.apk</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
+| Android<br><sub>روی همه‌ی دستگاه‌ها و تلویزیون کار می‌کنه · حجم بیشتر</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-android-universal.apk"><img src="https://img.shields.io/badge/Download-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-android-universal.apk</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | **macOS 12+**<br><sub>Intel و Apple Silicon</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-macos-universal.dmg"><img src="https://img.shields.io/badge/Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-macos-universal.dmg</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | **iPhone / iPad**<br><sub>iOS 15+ · IPA بدون امضا</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-ios-unsigned.ipa"><img src="https://img.shields.io/badge/Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="دانلود"></a><br><sub><code>NullVPN-ios-unsigned.ipa</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | Linux DEB<br><sub>amd64</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-linux-amd64.deb"><img src="https://img.shields.io/badge/Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="دانلود"></a><br><sub><code>NullVPN-linux-amd64.deb</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
@@ -51,129 +59,199 @@
 | Linux AppImage<br><sub>x86_64</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="دانلود"></a><br><sub><code>NullVPN-linux-x86_64.AppImage</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 | Linux Manual<br><sub>x64</sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest/download/NullVPN-linux-x64.tar.gz"><img src="https://img.shields.io/badge/Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="دانلود"></a><br><sub><code>NullVPN-linux-x64.tar.gz</code></sub> | <a href="https://github.com/snarefps/NullVPN/releases/latest"><img src="https://img.shields.io/github/v/release/snarefps/NullVPN?label=&style=flat-square&color=4c7dff" alt="آخرین نسخه"></a> |
 
-همه نسخه ها و تغییراتشون توی [صفحه Releases](https://github.com/snarefps/NullVPN/releases) هست.
+لیست کامل تغییرات و کد checksum همه‌ی فایل‌ها توی [صفحه Releases](https://github.com/snarefps/NullVPN/releases/latest) هست
+
+</div>
 
 > [!NOTE]
+> <div dir="rtl">
+>
 > فایل نصب ویندوز هنوز امضای دیجیتال نداره، برای همین ممکنه SmartScreen پیام
-> *«Windows protected your PC»* نشون بده. روی **More info** و بعد **Run anyway** بزن.
+> *«Windows protected your PC»* نشون بده. روی **More info** و بعد **Run anyway** بزن
+>
+> </div>
 
 > [!NOTE]
+> <div dir="rtl">
+>
 > توی اندروید ممکنه Google Play Protect بگه این برنامه هنوز اسکن نشده.
-> می تونی **Scan** رو بزنی تا بررسیش کنه، یا روی **More info** و بعد
-> **Install** بزنی. هر دوش اوکیه.
+> می‌تونی **Scan** رو بزنی تا بررسیش کنه، یا روی **More info** و بعد
+> **Install** بزنی. هر دوش اوکیه
+>
+> </div>
+
+<div dir="rtl">
+
+## 🆕 چی توی 2.3.0 تازه‌ست
+
+- 💾 **پشتیبان‌گیری و بازیابی** سرورها، اشتراک‌ها، حساب‌های ارائه‌دهنده، تنظیمات، DNS و شرط‌هات همه توی یه فایل رمزنگاری‌شده، اگه خواستی با رمز
+- 📱 **ویجت صفحه اصلی** برای اندروید، و آیفون و آیپد با iOS 18 یا بالاتر. بدون باز کردن برنامه وصل شو
+- 🔔 **یادآوری اشتراک** توی اندروید، آیفون و آیپد، وقتی حدود ۳ روز یا ۱۰٪ حجم مونده
+- 🏳️ **پرچم واقعی توی اسم‌ها** توی اسم سرور، اشتراک و ارائه‌دهنده، روی ویندوز هم
+- ⚡ **پینگی که میشه بهش اعتماد کرد** تست کل یه اشتراک دیگه بعد از چند تا سرور اول هی بالاتر نمیره
+- 🧭 **منطقه و شرط‌ها با هر فایل Geo کار می‌کنن** یه مورد اشتباه دیگه جلوی همه‌ی اتصال‌ها رو نمی‌گیره
+- 🛡️ **موتورهای تازه‌تر** Xray 26.12.20 و AmneziaWG 3.1.20261221
+- 🐛 **بیشترین رفع مشکل و پایداری تا الان**، روی همه‌ی پلتفرم‌ها
+
+همه‌ی تغییرات توی [صفحه‌ی نسخه 2.3.0](https://github.com/snarefps/NullVPN/releases/tag/v2.3.0) هست
 
 ## ✨ امکانات
 
-- **اتصال با یه ضربه**، با نمایش سرعت، زمان سشن و پینگ.
-- **ساب ها**: اضافه کردن با لینک، کد QR یا کلیپبورد و اپدیت با یه ضربه.
-- **پینگ گرفتن و انتخاب بهترین**: همه سرورها رو تست کن و به سریع ترین وصل شو.
-- **مسیریابی هوشمند**: سایت های داخلی مستقیم، چیزهایی که نمی خوای مسدود، بقیه از پروکسی.
-- **تنظیمات DNS**: پشتیبانی از DoH، DoT، DoQ و DNS معمولی، همراه FakeDNS.
-- **Aether (WARP)**: اتصال داخلی به Cloudflare WARP و MASQUE، با Tor اختیاری.
-- **دو حالت تانل در ویندوز**: حالت کامل TUN یا پروکسی سیستم.
-- **انتخاب برنامه ها در اندروید**: خودت انتخاب کن کدوم برنامه ها از VPN استفاده کنن.
-- **دکمه سریع در کنترل سنتر اندروید**: حتی وقتی برنامه بسته است، از نوار اعلان وصل شو.
-- **انگلیسی و فارسی**: پشتیبانی کامل راست به چپ با فونت استعداد (Estedad).
-- **تم روشن و تیره.**
+**اتصال**
 
-## 🔌 پروتکل ها
+- **اتصال با یه ضربه**، با نمایش سرعت، زمان اتصال و پینگ
+- **پینگ همه و حالت خودکار** همه‌ی سرورها رو تست کن، یا بذار برنامه خودش بهترین رو انتخاب کنه
+- **زنجیره‌ی سرورها** سرورهای خودت رو به هم وصل کن: دستگاه ← A ← B ← اینترنت
+- **Aether** اتصال داخلی به Cloudflare WARP و MASQUE، با Tor یا Psiphon اختیاری
+- **TUN یا پروکسی سیستم** توی کامپیوتر، برای کل دستگاه یا فقط برنامه‌هات
+- **انتخاب برنامه‌ها** توی اندروید و ویندوز. خودت بگو کدوم برنامه‌ها از تونل رد بشن
+
+**سرورها**
+
+- **اشتراک‌ها** با لینک، کد QR یا کلیپ‌بورد، هر کدوم با تنظیمات خودش
+- **حساب ارائه‌دهنده** وارد Zyro Panel ارائه‌دهنده‌ت شو و اشتراک و سرورهات رو ببین
+- **قفل** سرورت رو با یه لینک رمزنگاری‌شده بفرست که فقط با رمز یا روی دستگاه‌هایی که گفتی باز میشه
+- **علاقه‌مندی‌ها، جستجو و مرتب‌سازی** برای لیست‌های بلند
+
+**امنیت**
+
+- **Kill switch** اگه VPN قطع بشه و برنگرده، اینترنتت بسته می‌مونه
+- **تنظیمات DNS** پشتیبانی از DoH، DoT، DoQ و DNS معمولی، همراه FakeDNS و جلوگیری از نشت
+- **مسیریابی هوشمند** سایت‌های داخلی مستقیم، چیزهایی که نمی‌خوای مسدود، بقیه از پروکسی
+
+**ابزارها**
+
+- **تست سرعت، بررسی نشت IP و DNS، پینگ، CheckHost و عیب‌یابی شبکه**
+- **اشتراک‌گذاری VPN با هات‌اسپات** توی ویندوز، لینوکس و اندروید روت‌شده
+
+**برای راحتی تو**
+
+- **فارسی و انگلیسی**، با پشتیبانی کامل راست به چپ
+- **تم روشن و تیره**
+- **دکمه‌ی سریع توی نوار اعلان و پشتیبانی از Android TV**
+
+## 🔌 پروتکل‌ها
 
 | Protocol | Security | Transports |
 |---|---|---|
-| VLESS | TLS · REALITY | TCP · WebSocket · gRPC · HTTPUpgrade · XHTTP |
-| VMess | TLS | TCP · WebSocket · gRPC · HTTPUpgrade · XHTTP |
+| VLESS | TLS · REALITY | TCP · mKCP · WebSocket · gRPC · HTTPUpgrade · XHTTP |
+| VMess | TLS | TCP · mKCP · WebSocket · gRPC · HTTPUpgrade · XHTTP |
 | Trojan | TLS | TCP · WebSocket · gRPC |
 | Shadowsocks | — | TCP |
-| Aether | WARP · MASQUE | Tor (با پل های obfs4) |
+| Hysteria 2 | TLS | QUIC، با Salamander |
+| WireGuard · AmneziaWG | داخلی | UDP |
+| SOCKS · HTTP · HTTPS proxy | TLS برای HTTPS | TCP |
+| Aether | WARP · MASQUE | Tor (با پل‌های obfs4) یا Psiphon، که روی آیفون اجرا نمیشه |
 
 ## 🚀 شروع سریع
 
-۱. NullVPN رو از جدول بالا نصب کن.<br>
-۲. بخش **سرورها** رو باز کن و سرورهات رو اضافه کن: لینک ساب رو بزن، کد QR رو اسکن کن یا از کلیپبورد اضافه کن.<br>
-۳. **پینگ گرفتن و انتخاب بهترین** رو بزن تا سریع ترین سرور پیدا بشه.<br>
-۴. برگرد به **خانه** و دکمه بزرگ رو بزن تا وصل شی.
+۱. NullVPN رو از جدول بالا نصب کن<br>
+۲. بخش **سرورها** رو باز کن و سرورهات رو اضافه کن: لینک اشتراک رو بزن، کد QR رو اسکن کن یا از کلیپ‌بورد اضافه کن<br>
+۳. **پینگ گرفتن و انتخاب بهترین** رو بزن تا سریع‌ترین سرور پیدا بشه<br>
+۴. برگرد به **خانه** و دکمه‌ی بزرگ رو بزن تا وصل شی
 
 ## 🔒 حریم خصوصی
 
-NullVPN نه حساب کاربری داره، نه آمارگیری، نه تبلیغ. فقط با این ها ارتباط می گیره:
+NullVPN خودش نه حساب کاربری داره، نه آمارگیری، نه تبلیغ. فقط با این‌ها ارتباط می‌گیره:
 
-- سرورها و لینک های سابی که **خودت** اضافه می کنی؛
-- سرویس `ip-api.com`، برای نشون دادن ایپی و کشورت؛
-- یه لیست عمومی از رله ها، فقط وقتی توی Aether مکان خروج انتخاب کنی.
+- سرورها، لینک‌های اشتراک و پنل‌هایی که **خودت** اضافه می‌کنی
+- سرویس‌های عمومی `geojs.io`، `ip.sb`، `ipwho.is` و `ip-api.com`، برای نشون دادن IP و کشورت
+- گیت‌هاب، برای دیدن نسخه‌ی جدید و آپدیت داده‌های مسیریابی
+- آدرس‌های تست گوگل و کلادفلر، برای اینکه ببینه اتصال کار می‌کنه
+- یه لیست عمومی از رله‌ها، فقط وقتی توی Aether مکان خروج انتخاب کنی
 
-ارسال شناسه دستگاه به ارائه دهنده ساب **به صورت پیش فرض خاموشه** و اگه ارائه دهنده ات تعداد دستگاه رو محدود کرده، می تونی از تنظیمات روشنش کنی.
+ابزارهایی مثل تست سرعت و CheckHost با سرویس خودشون ارتباط می‌گیرن، فقط وقتی ازشون استفاده کنی
 
-## ❓ سوال های رایج
+شناسه‌ی دستگاه و نسخه‌ی سیستمت **به صورت پیش‌فرض** برای ارائه‌دهنده‌ی اشتراکت فرستاده میشه، تا پنل‌هایی که تعداد دستگاه رو محدود می‌کنن درست کار کنن. هیچ‌کدوم اطلاعات شخصی نداره و از تنظیمات می‌تونی خاموشش کنی
+
+## ❓ سوال‌های رایج
+
+<details>
+<summary><b>نسخه‌ی قدیمی دارم، چیکار کنم؟</b></summary>
+<br>
+نسخه‌ی 2.3.0 رو از جدول بالا دانلود کن و روی همون قبلی نصبش کن. نسخه‌های 1.0.0 تا 2.2.1 دیگه پشتیبانی نمیشن و اصلاحات مهم امنیتی و پایداری رو ندارن. اگه کسی فایل قدیمی برات فرستاد، لطفاً نصبش نکن
+</details>
 
 <details>
 <summary><b>کدوم فایل اندروید رو دانلود کنم؟</b></summary>
 <br>
-تقریبا همه گوشی های چند سال اخیر <b>arm64-v8a</b> می خوان. <b>armeabi-v7a</b> فقط برای گوشی های خیلی قدیمی ۳۲ بیتیه و <b>x86_64</b> فقط برای شبیه سازها.
+تقریباً همه‌ی گوشی‌های چند سال اخیر <b>arm64-v8a</b> می‌خوان. <b>armeabi-v7a</b> فقط برای گوشی‌های خیلی قدیمی ۳۲ بیتیه و <b>x86_64</b> فقط برای شبیه‌سازها. اگه نمی‌دونی کدوم، <b>universal</b> روی همه کار می‌کنه، فقط حجمش بیشتره
 </details>
 
 <details>
-<summary><b>ویندوز می گه «Windows protected your PC». امنه؟</b></summary>
+<summary><b>چطوری روی آیفون نصبش کنم؟</b></summary>
 <br>
-این پیام فقط به خاطر اینه که فایل نصب هنوز امضای دیجیتال نداره، نه اینکه مشکلی داشته باشه. روی <b>More info</b> و بعد <b>Run anyway</b> بزن.
+فایل IPA امضا نداره، پس باید با پروفایل توسعه‌دهنده‌ی اپل خودت امضاش کنی. پروفایل باید دسترسی Network Extension داشته باشه، وگرنه VPN روشن نمیشه
+</details>
+
+<details>
+<summary><b>چطوری همه چیز رو ببرم روی یه دستگاه جدید؟</b></summary>
+<br>
+برو به <b>تنظیمات ← پشتیبان‌گیری و بازیابی</b>، یه فایل پشتیبان بساز و روی دستگاه جدید بازش کن. سرورهای قفل‌دار کپی نمیشن، پس توی فایل نیستن. رمز فایل رو هم اگه یادت بره دیگه برنمی‌گرده
+</details>
+
+<details>
+<summary><b>ویندوز می‌گه «Windows protected your PC». امنه؟</b></summary>
+<br>
+این پیام فقط به خاطر اینه که فایل نصب هنوز امضای دیجیتال نداره، نه اینکه مشکلی داشته باشه. روی <b>More info</b> و بعد <b>Run anyway</b> بزن
 </details>
 
 <details>
 <summary><b>موقع نصب توی اندروید، Google Play Protect هشدار میده. امنه؟</b></summary>
 <br>
-Play Protect برای برنامه هایی که از بیرون گوگل پلی نصب میشن و هنوز اسکنشون نکرده هشدار میده. <b>Scan</b> رو بزن تا بررسیش کنه، یا روی <b>More info</b> و بعد <b>Install</b> بزن. هر دوش اوکیه.
+Play Protect برای برنامه‌هایی که از بیرون گوگل پلی نصب میشن و هنوز اسکنشون نکرده هشدار میده. <b>Scan</b> رو بزن تا بررسیش کنه، یا روی <b>More info</b> و بعد <b>Install</b> بزن. هر دوش اوکیه
 </details>
 
 <details>
-<summary><b>چرا نصب کننده دسترسی ادمین می خواد؟</b></summary>
+<summary><b>چرا نصب‌کننده دسترسی ادمین می‌خواد؟</b></summary>
 <br>
-حالت TUN یه کارت شبکه مجازی می سازه و ویندوز فقط با دسترسی ادمین اجازه این کار رو میده.
+حالت TUN یه کارت شبکه‌ی مجازی می‌سازه و ویندوز فقط با دسترسی ادمین اجازه‌ی این کار رو میده
 </details>
 
 <details>
 <summary><b>NullVPN خودش سرور داره؟</b></summary>
 <br>
-NullVPN یه کلاینته و سرور یا ساب رو خودت اضافه می کنی. گزینه داخلی Aether بدون هیچ سروری، از طریق Cloudflare WARP وصل میشه.
+NullVPN یه کلاینته و سرور یا اشتراک رو خودت اضافه می‌کنی. گزینه‌ی داخلی Aether بدون هیچ سروری، از طریق Cloudflare WARP وصل میشه
 </details>
 
 <details>
-<summary><b>دکمه سریع رو چطوری به کنترل سنتر اندروید اضافه کنم؟</b></summary>
+<summary><b>دکمه‌ی سریع رو چطوری به نوار اعلان اندروید اضافه کنم؟</b></summary>
 <br>
-نوار اعلان رو پایین بکش، <b>Edit</b> رو بزن و <b>NullVPN</b> رو بکش بین دکمه هات.
+نوار اعلان رو پایین بکش، <b>Edit</b> رو بزن و <b>NullVPN</b> رو بکش بین دکمه‌هات
 </details>
 
 ## 💬 کانال
 
-آپدیت ها و اطلاع رسانی ها اول توی کانال تلگرام میان:
+آپدیت‌ها و اطلاع‌رسانی‌ها اول توی کانال تلگرام میان:
 **[t.me/ZeroNullex](https://t.me/ZeroNullex)**
 
-باگ پیدا کردی یا پیشنهادی داری؟ [یه Issue باز کن](https://github.com/snarefps/NullVPN/issues).
+باگ پیدا کردی یا پیشنهادی داری؟ [یه Issue باز کن](https://github.com/snarefps/NullVPN/issues). **کپی گزارش مشکل** توی منوی گزارش‌ها، یه گزارش بدون آدرس و اسم سرورها و رمزهات می‌سازه
+
+<a id="credits"></a>
 
 ## 🙏 قدردانی
 
-NullVPN روی این پروژه ها ساخته شده و هر کدوم مجوز خودشون رو دارن.
+NullVPN روی این پروژه‌ها ساخته شده و هر کدوم مجوز خودشون رو دارن
 
 | Project | کاربرد | License |
 |---|---|---|
-| [Xray-core(patterniha)](https://github.com/patterniha/Xray-core) | The tunnel engine | MPL-2.0 |
+| [Xray-core (patterniha)](https://github.com/patterniha/Xray-core) | موتور تونل | MPL-2.0 |
 | [Aether](https://github.com/CluvexStudio/Aether) | WARP، MASQUE و Tor | AGPL-3.0 |
 | [Zeptun](https://github.com/Noisemux/zeptun) | TUN | MIT License |
-| [Wintun](https://www.wintun.net) | کارت شبکه TUN در ویندوز | Prebuilt binaries license |
-| [lyrebird](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird) | پل های obfs4 برای Tor | BSD-3-Clause |
-| [Iran-v2ray-rules](https://github.com/chocolate4u/Iran-v2ray-rules) | داده های مسیریابی | [See project](https://github.com/chocolate4u/Iran-v2ray-rules) |
+| [amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go) | WireGuard و AmneziaWG | MIT License |
+| [Psiphon tunnel core](https://github.com/Psiphon-Labs/psiphon-tunnel-core) | Psiphon توی Aether | GPL-3.0 |
+| [Wintun](https://www.wintun.net) | کارت شبکه‌ی TUN در ویندوز | Prebuilt binaries license |
+| [lyrebird](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird) | پل‌های obfs4 برای Tor | BSD-3-Clause |
+| [Iran-v2ray-rules](https://github.com/FDeghy/Iran-v2ray-rules) | داده‌های مسیریابی | [See project](https://github.com/FDeghy/Iran-v2ray-rules) |
 | [Estedad](https://github.com/aminabedi68/Estedad) | فونت فارسی | OFL-1.1 |
 | [Flutter](https://flutter.dev) | فریمورک برنامه | BSD-3-Clause |
 
 ## 📄 مجوز
 
-استفاده از NullVPN **رایگانه**، ولی متن باز نیست.
+استفاده از NullVPN **رایگانه**، ولی متن‌باز نیست
 
-می تونی نصبش کنی و روی دستگاه های خودت استفاده کنی. ولی کپی کردن، دوباره آپلود کردن، تغییر دادن، بسته بندی دوباره یا فروختنش مجاز **نیست** و طراحی، لوگو و اسمش هم نباید جای دیگه استفاده بشه. به جای فایل ها، لینک همین صفحه رو برای بقیه بفرست.
+می‌تونی نصبش کنی و روی دستگاه‌های خودت استفاده کنی. ولی کپی کردن، دوباره آپلود کردن، تغییر دادن، بسته‌بندی دوباره یا فروختنش مجاز **نیست** و طراحی، لوگو و اسمش هم نباید جای دیگه استفاده بشه. به جای فایل‌ها، لینک همین صفحه رو برای بقیه بفرست
 
-متن کامل: [مجوز NullVPN](LICENSE) (به انگلیسی). اجزای شخص ثالث مجوز خودشون رو دارن که توی بخش قدردانی اومده.
+متن کامل: [مجوز NullVPN](LICENSE) (به انگلیسی). اجزای شخص ثالث مجوز خودشون رو دارن که توی بخش [قدردانی](#credits) اومده
 
-</div>
-
-<div align="center">
-<br>
-ساخته شده با ❤️ توسط تیم <b>ZeroNullex</b>
 </div>
