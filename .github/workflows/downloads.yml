@@ -1,0 +1,47 @@
+name: Download count
+
+# Keeps the number in the README's "Downloads" badge up to date.
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/downloads.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Count and save
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          # Downloads of 1.0.0 to 2.2.1. They are no longer offered, so this stays
+          BEFORE: 2920
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$REPO/releases?per_page=100" > releases.json
+          mkdir badge
+          python3 - <<'EOF'
+          import json, os, re
+          # Everything after 2.2.1: leaves out 1.x, 2.0.x, 2.1.x and 2.2.x
+          old = re.compile(r'v(1|2\.[0-2])\.')
+          after = sum(f['download_count'] for r in json.load(open('releases.json'))
+                      if not old.match(r['tag_name']) for f in r['assets'])
+          total = int(os.environ['BEFORE']) + after
+          print(f'{after:,} since 2.2.1, {total:,} in all')
+          badge = {'schemaVersion': 1, 'label': 'downloads', 'message': f'{total:,}', 'color': '2ea043'}
+          json.dump(badge, open('badge/downloads.json', 'w'))
+          EOF
+          cd badge
+          # A branch of its own with one commit, so nothing piles up in main
+          git init -q -b badges
+          git add downloads.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m 'Update download count'
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$REPO.git" badges
