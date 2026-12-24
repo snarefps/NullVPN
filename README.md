@@ -1,7 +1,7 @@
 > [!CAUTION]
 > ## ⚠️ Using a version older than 2.3.0? Please update
 >
-> **Versions 1.0.0 to 2.2.1 are no longer supported and have been withdrawn.** They are missing important security and stability fixes that are in 2.3.0
+> **Versions 1.0.0 to 2.2.1 are no longer supported and have been withdrawn.** They are missing stability fixes that are in 2.3.0
 >
 > - **[Download the latest version](https://github.com/snarefps/NullVPN/releases/latest)** and install it over the old one. You don't need to uninstall first
 > - Don't install old NullVPN files from other sites, channels or chats
@@ -153,7 +153,7 @@ A device ID and your system version are sent to your subscription providers **by
 <details>
 <summary><b>I have an older version. What should I do?</b></summary>
 <br>
-Download 2.3.0 from the table above and install it over the old one. Versions 1.0.0 to 2.2.1 are no longer supported and are missing important security and stability fixes. If someone sends you an old file, please don't install it
+Download 2.3.0 from the table above and install it over the old one. Versions 1.0.0 to 2.2.1 are no longer supported and are missing stability fixes. If someone sends you an old file, please don't install it
 </details>
 
 <details>
