@@ -18,7 +18,7 @@
 No ads. No accounts. No tracking. Nothing to buy
 
 [![Latest release](https://img.shields.io/github/v/release/snarefps/NullVPN?style=for-the-badge&color=4c7dff&label=release)](https://github.com/snarefps/NullVPN/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/snarefps/NullVPN/total?style=for-the-badge&color=2ea043)](https://github.com/snarefps/NullVPN/releases)
+[![Downloads](https://img.shields.io/badge/downloads-2.9k%2B-2ea043?style=for-the-badge)](https://github.com/snarefps/NullVPN/releases)
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#download)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#download)
 [![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](#download)
